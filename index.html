@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Velour — Luxury Minimalist Shopify Theme · Live Demo</title>
-<meta name="description" content="Live interactive demo of Velour, a luxury minimalist editorial Shopify Online Store 2.0 theme for jewelry, ceramics, beauty and design-object stores. Designed & developed by Vesper Chen.">
+<meta name="description" content="Live interactive demo of Velour, a luxury minimalist editorial Shopify Online Store 2.0 theme for jewelry, ceramics, beauty and design-object stores. Designed &amp; developed by Vesper Chen.">
 <meta property="og:title" content="Velour — Luxury Minimalist Shopify Theme">
-<meta property="og:description" content="Interactive live demo storefront: editorial hero, variant swatches, slide-out cart and 6-language switcher.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23151412'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='40' fill='%23C6B8A3' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
+<meta property="og:description" content="Interactive live demo storefront: full-bleed editorial hero, studio photography, Prestige-grade hover motion, slide-out cart and 6-language switcher.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23161513'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='40' fill='%23D6C7B2' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="assets/demo.css">
 <script>
 (function(){try{var q=new URLSearchParams(location.search).get('lang');var l=q||localStorage.getItem('velour-lang')||'en';var ok=['en','ja','zh-Hant','zh-Hans','ko','es'];if(ok.indexOf(l)<0){l=l==='zh-TW'?'zh-Hant':(l.indexOf('zh')===0?'zh-Hans':'en')}document.documentElement.lang=l;document.documentElement.classList.add('i18n-pending')}catch(e){}})();
@@ -51,35 +51,54 @@
 </div>
 
 <main>
-  <section class="hero">
-    <div class="hero-copy">
-      <div class="eyebrow rv" data-i18n="hero_eyebrow">Autumn / Winter — Atelier Edition</div>
-      <h1 class="rv" style="--d:.08s"><span data-i18n="hero_l1">Objects made</span><span class="it" data-i18n="hero_l2">slowly, for a</span><span data-i18n="hero_l3">quieter life.</span></h1>
-      <p class="rv" style="--d:.16s" data-i18n="hero_body">Sculptural jewelry, hand-thrown tableware and botanical rituals — designed in small batches and finished by hand.</p>
-      <div class="hero-cta rv" style="--d:.24s">
-        <a class="btn" href="#collection"><span data-i18n="hero_cta">Shop the collection</span><span class="arr">→</span></a>
-        <a class="link" href="#lookbook" data-i18n="hero_cta2">Explore the journal</a>
-      </div>
-      <div class="hero-index">01 / 04</div>
+  <section class="hero" id="top">
+    <div class="hero-bg">
+      <img src="assets/images/hero-editorial.jpg" alt="Sculptural brushed gold cuff, dome ring and sand stoneware vessel on sunlit travertine" width="1280" height="720" fetchpriority="high" decoding="async">
     </div>
-    <div class="hero-media rv" id="heroArt">
-      <div class="frame"></div>
-      <div class="cap" data-i18n="hero_caption">Still life no. 04 — Sand stoneware &amp; vermeil</div>
+    <div class="hero-scrim" aria-hidden="true"></div>
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <div class="eyebrow hero-eyebrow" data-i18n="hero_eyebrow">Autumn / Winter — Atelier Edition</div>
+        <h1 class="hero-title">
+          <span class="line-mask"><span class="line" style="--ld:.18s" data-i18n="hero_l1">Objects made</span></span>
+          <span class="line-mask"><span class="line it" style="--ld:.32s" data-i18n="hero_l2">slowly, for a</span></span>
+          <span class="line-mask"><span class="line" style="--ld:.46s" data-i18n="hero_l3">quieter life.</span></span>
+        </h1>
+        <p class="hero-body" data-i18n="hero_body">Sculptural jewelry, hand-thrown tableware and botanical rituals — designed in small batches and finished by hand.</p>
+        <div class="hero-cta">
+          <a class="btn btn-light" href="#collection"><span data-i18n="hero_cta">Shop the collection</span><span class="arr" aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="#lookbook"><span data-i18n="hero_cta2">Explore the journal</span></a>
+        </div>
+      </div>
+      <div class="hero-meta">
+        <span class="hero-cap" data-i18n="hero_caption">Still life no. 04 — Sand stoneware &amp; vermeil</span>
+        <span class="hero-idx">01 / 04</span>
+      </div>
     </div>
   </section>
 
-  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track" id="marquee"></div>
+  </div>
 
   <section class="section" id="collection">
     <div class="col-head rv">
-      <div><div class="eyebrow" data-i18n="col_eyebrow">The Collection</div><h2 data-i18n="col_title">Pieces for everyday ritual</h2></div>
-      <div class="count" id="colCount">12 pieces</div>
+      <div>
+        <div class="eyebrow" data-i18n="col_eyebrow">The Collection</div>
+        <h2 data-i18n="col_title">Pieces for everyday ritual</h2>
+      </div>
+      <div class="col-meta">
+        <span class="demo-tag" data-i18n="pi_demo">Live demo</span>
+        <span class="count" id="colCount">12 pieces</span>
+      </div>
     </div>
     <div class="filters rv" role="group" aria-label="Filter">
-      <button class="pill" data-filter="all" aria-pressed="true" data-i18n="f_all">All</button>
-      <button class="pill" data-filter="jewelry" aria-pressed="false" data-i18n="f_jewelry">Sculptural Jewelry</button>
-      <button class="pill" data-filter="tableware" aria-pressed="false" data-i18n="f_table">Tableware</button>
-      <button class="pill" data-filter="botanical" aria-pressed="false" data-i18n="f_botanical">Botanical</button>
+      <div class="filter-tabs">
+        <button class="pill" data-filter="all" aria-pressed="true" data-i18n="f_all">All</button>
+        <button class="pill" data-filter="jewelry" aria-pressed="false" data-i18n="f_jewelry">Sculptural Jewelry</button>
+        <button class="pill" data-filter="tableware" aria-pressed="false" data-i18n="f_table">Tableware</button>
+        <button class="pill" data-filter="botanical" aria-pressed="false" data-i18n="f_botanical">Botanical</button>
+      </div>
       <label class="search-box"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="searchInput" type="search" placeholder="Search pieces…" data-i18n-ph="search_ph" aria-label="Search"></label>
     </div>
     <div class="grid" id="grid"></div>
@@ -95,31 +114,41 @@
         <a class="link" href="#collection" data-i18n="look_link">View the lookbook</a>
       </div>
       <div class="look-media">
-        <figure class="tall rv" id="lookA"><figcaption data-i18n="look_cap1">Solène, worn long</figcaption></figure>
-        <figure class="wide rv" style="--d:.1s" id="lookB"><figcaption data-i18n="look_cap2">A table set slowly</figcaption></figure>
-        <figure class="wide rv" style="--d:.18s" id="lookC"></figure>
+        <figure class="tall rv" id="lookA">
+          <div class="img-wrap"><img src="assets/images/look-tall.jpg" alt="Macro study of gold dome signet ring and cuff on cream cashmere" width="864" height="1152"></div>
+          <figcaption data-i18n="look_cap1">Solène, worn long</figcaption>
+        </figure>
+        <figure class="wide rv" style="--d:.1s" id="lookB">
+          <div class="img-wrap"><img src="assets/images/look-table.jpg" alt="Hand-thrown matte stoneware carafe, bowl and cups on honed travertine" width="1152" height="864"></div>
+          <figcaption data-i18n="look_cap2">A table set slowly</figcaption>
+        </figure>
+        <figure class="wide rv" style="--d:.18s" id="lookC">
+          <div class="img-wrap"><img src="assets/images/look-botanical.jpg" alt="Amber botanical dropper bottle with travertine and stoneware candle" width="1152" height="864"></div>
+        </figure>
       </div>
     </div>
   </section>
 
   <section class="section" id="story">
     <div class="story">
-      <div class="story-media rv" id="storyArt"></div>
-      <div class="rv" style="--d:.1s">
+      <div class="story-media rv" id="storyArt">
+        <img src="assets/images/story-atelier.jpg" alt="Atelier workbench with unfired stoneware vessels, raw linen and brass calipers" width="1152" height="864">
+      </div>
+      <div class="story-copy rv" style="--d:.12s">
         <div class="eyebrow" data-i18n="story_eyebrow">Our atelier</div>
         <h2 data-i18n="story_title">Made by hand, in small numbers.</h2>
         <p data-i18n="story_body">Velour began as a small studio working with independent makers. We design slowly, choose materials for how they age, and finish every piece by hand.</p>
-        <a class="link" href="#story" data-i18n="story_link">Read our story</a>
-        <div class="stats">
-          <div><b>12</b><span data-i18n="stat1">Independent makers</span></div>
-          <div><b>100%</b><span data-i18n="stat2">Recycled metals</span></div>
-          <div><b>0</b><span data-i18n="stat3">Plastic-free packaging</span></div>
+        <a class="link" href="#collection" data-i18n="story_link">Read our story</a>
+        <div class="pillars">
+          <div><b>01</b><span data-i18n="stat1">Independent makers</span></div>
+          <div><b>02</b><span data-i18n="stat2">Recycled metals</span></div>
+          <div><b>03</b><span data-i18n="stat3">Plastic-free packaging</span></div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="news">
+  <section class="news" id="newsletter">
     <div class="eyebrow rv" data-i18n="news_eyebrow">Letters from the atelier</div>
     <h2 class="rv" style="--d:.08s" data-i18n="news_title">Notes on craft, new editions and private previews.</h2>
     <form class="rv" style="--d:.16s" id="newsForm"><input type="email" required placeholder="Email address" data-i18n-ph="news_ph" aria-label="Email"><button type="submit" data-i18n="news_btn">Subscribe</button></form>
@@ -160,7 +189,7 @@
   <div class="cart-foot" id="cartFoot">
     <div class="sub"><span data-i18n="subtotal">Subtotal</span><b id="subtotal">$0</b></div>
     <p class="note" data-i18n="taxes">Shipping and taxes calculated at checkout.</p>
-    <button class="btn full" id="checkoutBtn"><span data-i18n="checkout">Checkout</span><span class="arr">→</span></button>
+    <button class="btn full" id="checkoutBtn"><span data-i18n="checkout">Checkout</span><span class="arr" aria-hidden="true">→</span></button>
     <p class="cart-msg" id="cartMsg" role="status"></p>
   </div>
 </aside>
@@ -173,7 +202,6 @@
 
 <div class="toast" id="toast" role="status"></div>
 
-<script src="assets/art.js"></script>
 <script src="assets/data.js"></script>
 <script src="assets/demo.js"></script>
 </body>
