@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Velour — Luxury Minimalist Shopify Theme · Live Demo</title>
+<meta name="description" content="Live interactive demo of Velour, a luxury minimalist editorial Shopify Online Store 2.0 theme for jewelry, ceramics, beauty and design-object stores. Designed & developed by Vesper Chen.">
+<meta property="og:title" content="Velour — Luxury Minimalist Shopify Theme">
+<meta property="og:description" content="Interactive live demo storefront: editorial hero, variant swatches, slide-out cart and 6-language switcher.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23151412'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='40' fill='%23C6B8A3' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/demo.css">
+<script>
+(function(){try{var q=new URLSearchParams(location.search).get('lang');var l=q||localStorage.getItem('velour-lang')||'en';var ok=['en','ja','zh-Hant','zh-Hans','ko','es'];if(ok.indexOf(l)<0){l=l==='zh-TW'?'zh-Hant':(l.indexOf('zh')===0?'zh-Hans':'en')}document.documentElement.lang=l;document.documentElement.classList.add('i18n-pending')}catch(e){}})();
+</script>
+<style>html.i18n-pending body{visibility:hidden}</style>
+</head>
+<body>
+<div class="announce" id="announce" data-i18n="announce">Complimentary shipping on orders over $150 · Gift wrapping included</div>
+
+<header class="header" id="header">
+  <div class="header-in">
+    <nav class="nav" aria-label="Primary">
+      <a href="#collection" data-i18n="nav_new">New In</a>
+      <a href="#collection" data-filter-link="jewelry" data-i18n="nav_jewelry">Jewelry</a>
+      <a href="#collection" data-filter-link="tableware" data-i18n="nav_table">Tableware</a>
+      <a href="#collection" data-filter-link="botanical" data-i18n="nav_botanical">Botanical</a>
+      <a href="#lookbook" data-i18n="nav_journal">Journal</a>
+    </nav>
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></svg></button>
+    <a class="logo" href="#" aria-label="Velour home">Velour</a>
+    <div class="tools">
+      <button class="icon-btn search-btn" id="searchBtn" aria-label="Search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></button>
+      <button class="icon-btn acct-btn" aria-label="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20c1.4-3.8 4.2-5.6 7.5-5.6s6.1 1.8 7.5 5.6"/></svg></button>
+      <div class="lang" id="lang">
+        <button class="lang-btn" id="langBtn" aria-haspopup="true" aria-expanded="false" aria-label="Language"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.6 3.6 5.4 3.6 8.5s-1 5.9-3.6 8.5c-2.6-2.6-3.6-5.4-3.6-8.5S9.4 6.1 12 3.5z"/></svg><span id="langCur">EN</span><svg class="chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="lang-menu" role="menu" id="langMenu"></div>
+      </div>
+      <button class="icon-btn bag-btn" id="bagBtn" aria-label="Bag" aria-controls="cart"><svg viewBox="0 0 24 24"><path d="M5.5 8h13l-1 12.5h-11z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg><span class="bag-count" id="bagCount">0</span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mnav" id="mnav" aria-hidden="true">
+  <div class="mnav-top"><span class="logo">Velour</span><button class="x" id="mnavClose" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <a class="ml" href="#collection" data-i18n="nav_new">New In</a>
+  <a class="ml" href="#collection" data-filter-link="jewelry" data-i18n="nav_jewelry">Jewelry</a>
+  <a class="ml" href="#collection" data-filter-link="tableware" data-i18n="nav_table">Tableware</a>
+  <a class="ml" href="#collection" data-filter-link="botanical" data-i18n="nav_botanical">Botanical</a>
+  <a class="ml" href="#lookbook" data-i18n="nav_journal">Journal</a>
+  <div class="mlang" id="mLang" role="radiogroup" aria-label="Language"></div>
+</div>
+
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow rv" data-i18n="hero_eyebrow">Autumn / Winter — Atelier Edition</div>
+      <h1 class="rv" style="--d:.08s"><span data-i18n="hero_l1">Objects made</span><span class="it" data-i18n="hero_l2">slowly, for a</span><span data-i18n="hero_l3">quieter life.</span></h1>
+      <p class="rv" style="--d:.16s" data-i18n="hero_body">Sculptural jewelry, hand-thrown tableware and botanical rituals — designed in small batches and finished by hand.</p>
+      <div class="hero-cta rv" style="--d:.24s">
+        <a class="btn" href="#collection"><span data-i18n="hero_cta">Shop the collection</span><span class="arr">→</span></a>
+        <a class="link" href="#lookbook" data-i18n="hero_cta2">Explore the journal</a>
+      </div>
+      <div class="hero-index">01 / 04</div>
+    </div>
+    <div class="hero-media rv" id="heroArt">
+      <div class="frame"></div>
+      <div class="cap" data-i18n="hero_caption">Still life no. 04 — Sand stoneware &amp; vermeil</div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+  <section class="section" id="collection">
+    <div class="col-head rv">
+      <div><div class="eyebrow" data-i18n="col_eyebrow">The Collection</div><h2 data-i18n="col_title">Pieces for everyday ritual</h2></div>
+      <div class="count" id="colCount">12 pieces</div>
+    </div>
+    <div class="filters rv" role="group" aria-label="Filter">
+      <button class="pill" data-filter="all" aria-pressed="true" data-i18n="f_all">All</button>
+      <button class="pill" data-filter="jewelry" aria-pressed="false" data-i18n="f_jewelry">Sculptural Jewelry</button>
+      <button class="pill" data-filter="tableware" aria-pressed="false" data-i18n="f_table">Tableware</button>
+      <button class="pill" data-filter="botanical" aria-pressed="false" data-i18n="f_botanical">Botanical</button>
+      <label class="search-box"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="searchInput" type="search" placeholder="Search pieces…" data-i18n-ph="search_ph" aria-label="Search"></label>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="empty-note" id="emptyNote" hidden data-i18n="no_results">No pieces match your search.</div>
+  </section>
+
+  <section class="section look" id="lookbook">
+    <div class="look-grid">
+      <div class="look-copy rv">
+        <div class="eyebrow" data-i18n="look_eyebrow">Lookbook — Vol. 03</div>
+        <h2 data-i18n="look_title">The art of the everyday</h2>
+        <p data-i18n="look_body">A study in proportion, material and light. Pieces designed to live together — on the body, on the table, by the window.</p>
+        <a class="link" href="#collection" data-i18n="look_link">View the lookbook</a>
+      </div>
+      <div class="look-media">
+        <figure class="tall rv" id="lookA"><figcaption data-i18n="look_cap1">Solène, worn long</figcaption></figure>
+        <figure class="wide rv" style="--d:.1s" id="lookB"><figcaption data-i18n="look_cap2">A table set slowly</figcaption></figure>
+        <figure class="wide rv" style="--d:.18s" id="lookC"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="story">
+    <div class="story">
+      <div class="story-media rv" id="storyArt"></div>
+      <div class="rv" style="--d:.1s">
+        <div class="eyebrow" data-i18n="story_eyebrow">Our atelier</div>
+        <h2 data-i18n="story_title">Made by hand, in small numbers.</h2>
+        <p data-i18n="story_body">Velour began as a small studio working with independent makers. We design slowly, choose materials for how they age, and finish every piece by hand.</p>
+        <a class="link" href="#story" data-i18n="story_link">Read our story</a>
+        <div class="stats">
+          <div><b>12</b><span data-i18n="stat1">Independent makers</span></div>
+          <div><b>100%</b><span data-i18n="stat2">Recycled metals</span></div>
+          <div><b>0</b><span data-i18n="stat3">Plastic-free packaging</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="news">
+    <div class="eyebrow rv" data-i18n="news_eyebrow">Letters from the atelier</div>
+    <h2 class="rv" style="--d:.08s" data-i18n="news_title">Notes on craft, new editions and private previews.</h2>
+    <form class="rv" style="--d:.16s" id="newsForm"><input type="email" required placeholder="Email address" data-i18n-ph="news_ph" aria-label="Email"><button type="submit" data-i18n="news_btn">Subscribe</button></form>
+    <div class="ok" id="newsOk" role="status"></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="foot-grid">
+    <div><a class="logo" href="#">Velour</a><p data-i18n="foot_note">Demo storefront for the Velour Shopify theme. Products and prices shown are sample content.</p></div>
+    <div><h4 data-i18n="foot_shop">Shop</h4><ul><li><a href="#collection" data-filter-link="jewelry" data-i18n="nav_jewelry">Jewelry</a></li><li><a href="#collection" data-filter-link="tableware" data-i18n="nav_table">Tableware</a></li><li><a href="#collection" data-filter-link="botanical" data-i18n="nav_botanical">Botanical</a></li></ul></div>
+    <div><h4 data-i18n="foot_about">Atelier</h4><ul><li><a href="#story" data-i18n="story_link">Read our story</a></li><li><a href="#lookbook" data-i18n="look_link">View the lookbook</a></li><li><a href="#story" data-i18n="foot_stores">Stockists</a></li></ul></div>
+    <div><h4 data-i18n="foot_help">Client care</h4><ul><li><a href="mailto:chenruozhu0614@gmail.com" data-i18n="foot_contact">Contact</a></li><li><a href="#collection" data-i18n="foot_faq">Shipping &amp; returns</a></li><li><a href="#collection" data-i18n="foot_care">Care guide</a></li></ul></div>
+  </div>
+  <div class="wordmark" aria-hidden="true">VELOUR</div>
+</footer>
+
+<div class="pinfo-wrap">
+  <aside class="pinfo" aria-label="Project info">
+    <div class="ph"><span class="dot"></span>PROJECT INFO</div>
+    <div class="pn">Vesper Chen</div>
+    <div class="pd" data-i18n="pi_desc">Designer &amp; developer of the Velour Shopify theme</div>
+    <a href="mailto:chenruozhu0614@gmail.com">Contact: chenruozhu0614@gmail.com</a>
+  </aside>
+</div>
+<div class="legal">
+  <span>© 2026 Velour Shopify Theme. Designed &amp; Developed by Vesper Chen. | Email: <a href="mailto:chenruozhu0614@gmail.com">chenruozhu0614@gmail.com</a></span>
+  <span data-i18n="pi_demo">Live demo</span>
+</div>
+
+<div class="scrim" id="scrim"></div>
+
+<aside class="drawer" id="cart" role="dialog" aria-modal="true" aria-labelledby="cartTitle" aria-hidden="true">
+  <div class="drawer-head"><h2 id="cartTitle"><span data-i18n="cart_title">Your bag</span><small id="cartCountLabel">(0)</small></h2><button class="x" data-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="ship" id="ship"><p id="shipText"></p><div class="bar"><i id="shipBar"></i></div></div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-empty" id="cartEmpty" hidden><div><p data-i18n="cart_empty">Your bag is empty.</p><button class="btn" data-close><span data-i18n="cart_empty_cta">Continue browsing</span></button></div></div>
+  <div class="cart-foot" id="cartFoot">
+    <div class="sub"><span data-i18n="subtotal">Subtotal</span><b id="subtotal">$0</b></div>
+    <p class="note" data-i18n="taxes">Shipping and taxes calculated at checkout.</p>
+    <button class="btn full" id="checkoutBtn"><span data-i18n="checkout">Checkout</span><span class="arr">→</span></button>
+    <p class="cart-msg" id="cartMsg" role="status"></p>
+  </div>
+</aside>
+
+<aside class="pd" id="pd" role="dialog" aria-modal="true" aria-labelledby="pdTitle" aria-hidden="true">
+  <button class="x" data-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <div class="pd-gallery"><div class="thumbs" id="pdThumbs"></div><div class="stage" id="pdStage"></div></div>
+  <div class="pd-info" id="pdInfo"></div>
+</aside>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="assets/art.js"></script>
+<script src="assets/data.js"></script>
+<script src="assets/demo.js"></script>
+</body>
+</html>
